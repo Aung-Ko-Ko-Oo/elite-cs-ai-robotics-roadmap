@@ -168,6 +168,8 @@ Mathematics is the language of AI and CS. Do not rush this phase.
 | **SLAM & Autonomous Navigation** | [Cyrill Stachniss — SLAM](https://www.youtube.com/playlist?list=PLgnQpQtFTOGQrZ4O5QzbIHgl3b1JHimN_) | Thrun et al. — Probabilistic Robotics · Barfoot — State Estimation for Robotics 2e | EKF-SLAM implementation; visual odometry; ROS2 + Gazebo maze navigation |
 | **ROS2 & Embedded Systems** | [Articulated Robotics — ROS2](https://www.youtube.com/playlist?list=PLLSegLrePhdh-WV6mJIzwfMgXKx8JlFwW) · [ETH Zurich — Programming for Robotics](https://www.youtube.com/playlist?list=PLPt6mGDkq0BK-ViCvQcvyBR1UNQdGrh6o) | [ROS2 Humble Docs (Free)](https://docs.ros.org/en/humble/) | ROS2 differential drive robot in Gazebo; Nav2 stack; real hardware (RPi + Arduino) |
 
+**Optional navigation project companion:** [BotsTest](https://botstest.com/) provides a [navigation, mapping, and localization roadmap](https://botstest.com/roadmaps/build/navigation-mapping-localization/) for checking map quality and recording route and recovery outcomes.
+
 ---
 
 ## Phase 7 — Research Methods
